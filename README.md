@@ -1,8 +1,12 @@
-# TeWei02.github.io
+<div align="center">
+
+<img src="assets/banner.svg" alt="TeWei02.github.io" width="100%"/>
+
+</div>
 
 **Language:** [![English](https://img.shields.io/badge/English-English-blue?style=flat-square)](README.en.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-%E4%B8%AD%E6%96%87%E7%89%88-blue?style=flat-square)](README.md)
 
-Personal website and portfolio of **柯德瑋 (Te-Wei Ko)** — CS student at Southern Taiwan University of Science and Technology (STUST), exploring the essence of "experience" through affective computing, interaction design, and semantic perception.
+Personal website and portfolio of **柯德瑋 (Te-Wei Ko)**, founder of Modern Tech （摩登科技） in Tainan, Taiwan — exploring how experience can be computed and rebuilt through affective computing, cognitive science, interaction design, and accessible tactile interfaces.
 
 ## Highlights
 
